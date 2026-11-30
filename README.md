@@ -62,7 +62,7 @@ Accepted values:
 Requires macOS, Things 3 and [uv](https://docs.astral.sh/uv/).
 
 ```sh
-git clone <repo-url> ~/.mcp/things-applescript-mcp
+git clone https://github.com/runeb/things-applescript-mcp.git ~/.mcp/things-applescript-mcp
 cd ~/.mcp/things-applescript-mcp
 uv sync
 ```
