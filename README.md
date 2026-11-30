@@ -1,5 +1,7 @@
 # things-applescript-mcp
 
+<!-- mcp-name: io.github.runeb/things-applescript-mcp -->
+
 A small local [MCP](https://modelcontextprotocol.io) server for [Things 3](https://culturedcode.com/things/) that talks to Things only through `osascript` (JXA and AppleScript).
 
 It never reads the Things SQLite database, so it doesn't need Full Disk Access. It needs only **Automation** permission to control Things3.
@@ -61,22 +63,28 @@ Accepted values:
 
 Requires macOS, Things 3 and [uv](https://docs.astral.sh/uv/).
 
-```sh
-git clone https://github.com/runeb/things-applescript-mcp.git ~/.mcp/things-applescript-mcp
-cd ~/.mcp/things-applescript-mcp
-uv sync
-```
-
 Add the server to `~/Library/Application Support/Claude/claude_desktop_config.json`, under `mcpServers`:
 
 ```json
 "things": {
-  "command": "/Users/<you>/.local/bin/uv",
-  "args": ["--directory", "/Users/<you>/.mcp/things-applescript-mcp", "run", "server.py"]
+  "command": "/Users/<you>/.local/bin/uvx",
+  "args": ["things-applescript-mcp"]
 }
 ```
 
-Use absolute paths. Claude Desktop doesn't use your shell's `PATH`, and it doesn't expand `~`. Restart Claude afterwards.
+`uvx` downloads the package from PyPI and runs it. Use the absolute path to `uvx` (`which uvx` shows it): Claude Desktop doesn't use your shell's `PATH`. Restart Claude afterwards.
+
+Other MCP clients work the same way: run `uvx things-applescript-mcp` as a stdio server.
+
+### Running from a checkout
+
+```sh
+git clone https://github.com/runeb/things-applescript-mcp.git
+cd things-applescript-mcp
+uv sync
+```
+
+Then point the client at `uv` with `"args": ["--directory", "/absolute/path/to/things-applescript-mcp", "run", "things-applescript-mcp"]`.
 
 ### Automation permission
 

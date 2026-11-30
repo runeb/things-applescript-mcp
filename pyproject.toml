@@ -1,9 +1,35 @@
 [project]
 name = "things-applescript-mcp"
 version = "0.1.0"
-description = "Local MCP server for Things 3 that uses only AppleScript/JXA"
+description = "MCP server for Things 3 that uses only AppleScript/JXA, so it needs no Full Disk Access"
+readme = "README.md"
 license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Rune Botten" }]
 requires-python = ">=3.12"
+keywords = ["mcp", "things", "things3", "applescript", "jxa", "macos", "todo"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: MacOS X",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business :: Scheduling",
+]
 dependencies = [
     "mcp>=2",
 ]
+
+[project.urls]
+Homepage = "https://github.com/runeb/things-applescript-mcp"
+Repository = "https://github.com/runeb/things-applescript-mcp"
+Issues = "https://github.com/runeb/things-applescript-mcp/issues"
+
+[project.scripts]
+things-applescript-mcp = "things_applescript_mcp.server:main"
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"

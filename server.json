@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.runeb/things-applescript-mcp",
+  "title": "Things 3 (AppleScript)",
+  "description": "Things 3 to-dos via AppleScript/JXA only: no database, no Full Disk Access needed.",
+  "repository": {
+    "url": "https://github.com/runeb/things-applescript-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "things-applescript-mcp",
+      "version": "0.1.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

@@ -780,5 +780,9 @@ def delete_todo(id: TodoId) -> dict[str, Any]:
     return _run(_DELETE_TODO, {"id": _require(id, "id")})
 
 
-if __name__ == "__main__":
+def main() -> None:
     mcp.run()
+
+
+if __name__ == "__main__":
+    main()
