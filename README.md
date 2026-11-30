@@ -68,13 +68,13 @@ Add the server to `~/Library/Application Support/Claude/claude_desktop_config.js
 ```json
 "things": {
   "command": "/Users/<you>/.local/bin/uvx",
-  "args": ["things-applescript-mcp"]
+  "args": ["things-applescript-mcp@latest"]
 }
 ```
 
-`uvx` downloads the package from PyPI and runs it. Use the absolute path to `uvx` (`which uvx` shows it): Claude Desktop doesn't use your shell's `PATH`. Restart Claude afterwards.
+`uvx` downloads the package from PyPI and runs it. `@latest` makes it check for a new release each time it starts; without it, `uvx` keeps using the first version it downloaded. Use the absolute path to `uvx` (`which uvx` shows it): Claude Desktop doesn't use your shell's `PATH`. Restart Claude afterwards.
 
-Other MCP clients work the same way: run `uvx things-applescript-mcp` as a stdio server.
+Other MCP clients work the same way: run `uvx things-applescript-mcp@latest` as a stdio server.
 
 ### Running from a checkout
 
