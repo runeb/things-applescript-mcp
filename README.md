@@ -70,10 +70,6 @@ Failures come back as MCP tool errors with a readable message, for example:
 - **Adding to a list other than Inbox.** `add_todo` checks the destination first, creates the to-do in the Inbox, then moves it. If the move fails, it moves the new to-do to the Trash so nothing half-done is left in the Inbox.
 - **Locale-independent lists.** Built-in lists are looked up by their internal ids (`TMInboxListSource`, `TMTodayListSource`, `TMNextListSource`, `TMCalendarListSource`, `TMSomedayListSource`), not by their names, which change with the UI language.
 
-## Dependencies
-
-`mcp` is pinned to `>=1.2,<2`. Version 2 of the Python SDK renamed `FastMCP` to `MCPServer`.
-
 ## License
 
 [MIT](LICENSE)

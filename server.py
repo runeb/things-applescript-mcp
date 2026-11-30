@@ -19,10 +19,10 @@ import subprocess
 from datetime import date
 from typing import Any
 
-from mcp.server.fastmcp import FastMCP
-from mcp.server.fastmcp.exceptions import ToolError
+from mcp.server.mcpserver import MCPServer
+from mcp.server.mcpserver.exceptions import ToolError
 
-mcp = FastMCP("things-applescript")
+mcp = MCPServer("things-applescript-mcp")
 
 # Built-in list ids are stable regardless of the UI language.
 READABLE_LISTS = {
