@@ -112,6 +112,10 @@ Failures come back as MCP tool errors with a readable message, for example:
 - **Adding to a list other than Inbox.** `add_todo` checks the destination first, creates the to-do in the Inbox, then schedules or moves it. If that fails, it moves the new to-do to the Trash so nothing half-done is left in the Inbox.
 - **Locale-independent lists.** Built-in lists are looked up by their internal ids (`TMInboxListSource`, `TMTodayListSource`, `TMNextListSource`, `TMCalendarListSource`, `TMSomedayListSource`), not by their names, which change with the UI language.
 
+## Development
+
+See [CLAUDE.md](CLAUDE.md) for how the code is organised, the Things scripting quirks it works around, the live test script and the release process.
+
 ## License
 
 [MIT](LICENSE)
