@@ -1,8 +1,10 @@
-# things-applescript
+# things-applescript-mcp
 
 A small local [MCP](https://modelcontextprotocol.io) server for [Things 3](https://culturedcode.com/things/) that talks to Things only through `osascript` (JXA and AppleScript).
 
 It never reads the Things SQLite database, so it doesn't need Full Disk Access. It needs only **Automation** permission to control Things3.
+
+> This is an unofficial project. It isn't made, endorsed or supported by Cultured Code. Things is a trademark of Cultured Code GmbH & Co. KG.
 
 ## Tools
 
@@ -28,7 +30,8 @@ It never reads the Things SQLite database, so it doesn't need Full Disk Access. 
 Requires macOS, Things 3 and [uv](https://docs.astral.sh/uv/).
 
 ```sh
-cd ~/.mcp/things-applescript
+git clone <repo-url> ~/.mcp/things-applescript-mcp
+cd ~/.mcp/things-applescript-mcp
 uv sync
 ```
 
@@ -37,7 +40,7 @@ Add the server to `~/Library/Application Support/Claude/claude_desktop_config.js
 ```json
 "things": {
   "command": "/Users/<you>/.local/bin/uv",
-  "args": ["--directory", "/Users/<you>/.mcp/things-applescript", "run", "server.py"]
+  "args": ["--directory", "/Users/<you>/.mcp/things-applescript-mcp", "run", "server.py"]
 }
 ```
 
@@ -70,3 +73,7 @@ Failures come back as MCP tool errors with a readable message, for example:
 ## Dependencies
 
 `mcp` is pinned to `>=1.2,<2`. Version 2 of the Python SDK renamed `FastMCP` to `MCPServer`.
+
+## License
+
+[MIT](LICENSE)
